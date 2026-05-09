@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Online IP Lookup Tool - Check Your IP Address Instantly</title>
+    <meta name="description" content="Free online IP lookup tool. Instantly check your IP address, location, ISP, and timezone. No registration required.">
+    <meta name="keywords" content="IP lookup, check IP address, what is my IP, IP finder, IP location, IP geolocation">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://your-domain.com/">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🔍 IP Lookup Tool</h1>
+        <p>Check your IP address and location instantly - Free & Fast</p>
+    </header>
+
+    <main>
+        <div class="tool-container">
+            <div class="ip-display">
+                <h2>Your IP Address</h2>
+                <div class="ip-address" id="ipAddress">Loading...</div>
+            </div>
+
+            <div class="ip-details" id="ipDetails">
+                <div class="detail-item">
+                    <span class="label">City:</span>
+                    <span class="value" id="city">Loading...</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Country:</span>
+                    <span class="value" id="country">Loading...</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">ISP:</span>
+                    <span class="value" id="isp">Loading...</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Timezone:</span>
+                    <span class="value" id="timezone">Loading...</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Latitude:</span>
+                    <span class="value" id="latitude">Loading...</span>
+                </div>
+                <div class="detail-item">
+                    <span class="label">Longitude:</span>
+                    <span class="value" id="longitude">Loading...</span>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="refresh-btn" onclick="refreshIP()">
+                    🔄 Refresh
+                </button>
+            </div>
+
+            <div class="info-section">
+                <h3>What is an IP Address?</h3>
+                <p>An IP address (Internet Protocol address) is a unique numerical label assigned to each device connected to a computer network. It serves two main functions: host or network interface identification and location addressing.</p>
+            </div>
+
+            <div class="info-section">
+                <h3>Why Check Your IP?</h3>
+                <ul>
+                    <li>Verify your current location and ISP</li>
+                    <li>Troubleshoot network connectivity issues</li>
+                    <li>Check if your VPN or proxy is working correctly</li>
+                    <li>Identify potential security risks</li>
+                </ul>
+            </div>
+
+            <div class="info-section">
+                <h3>How to Protect Your IP?</h3>
+                <p>Your IP address can reveal your approximate location and online activities. To protect your privacy and security online, consider using a reputable VPN service.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="affiliate-section">
+            <h3>🛡️ Recommended Services</h3>
+            <p>Protect your privacy with these top-rated VPN services:</p>
+
+            <div class="affiliate-cards">
+                <a href="YOUR_NORDVPN_LINK_HERE" class="affiliate-card" target="_blank" rel="nofollow noopener noreferrer">
+                    <div class="card-header">
+                        <h4>NordVPN</h4>
+                        <span class="rating">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p>The world's most advanced VPN service</p>
+                    <ul class="features">
+                        <li>✓ 5000+ servers worldwide</li>
+                        <li>✓ Military-grade encryption</li>
+                        <li>✓ No-logs policy</li>
+                        <li>✓ 30-day money-back guarantee</li>
+                    </ul>
+                    <span class="cta">Get 70% Off + 3 Months Free</span>
+                </a>
+
+                <a href="YOUR_SURFSHARK_LINK_HERE" class="affiliate-card" target="_blank" rel="nofollow noopener noreferrer">
+                    <div class="card-header">
+                        <h4>Surfshark</h4>
+                        <span class="rating">⭐⭐⭐⭐⭐</span>
+                    </div>
+                    <p>Best value VPN with unlimited connections</p>
+                    <ul class="features">
+                        <li>✓ Unlimited device connections</li>
+                        <li>✓ CleanWeb ad blocker</li>
+                        <li>✓ Whitelister feature</li>
+                        <li>✓ 30-day money-back guarantee</li>
+                    </ul>
+                    <span class="cta">Get 81% Off + 2 Months Free</span>
+                </a>
+            </div>
+
+            <div class="privacy-warning">
+                <p>⚠️ <strong>Your IP is exposed!</strong> Your online activities can be tracked. Protect your privacy now.</p>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-of-service.html">Terms of Service</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

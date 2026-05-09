@@ -1,0 +1,33 @@
+{
+  "name": "ip-lookup-tool",
+  "version": "1.0.0",
+  "description": "Free online IP lookup tool for 50-year passive income empire",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000",
+    "deploy:vercel": "vercel --prod",
+    "deploy:netlify": "netlify deploy --prod"
+  },
+  "keywords": [
+    "ip-lookup",
+    "ip-address",
+    "geolocation",
+    "network-tools",
+    "passive-income",
+    "affiliate-marketing"
+  ],
+  "author": "50-Year Passive Income Empire",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/ip-lookup-tool.git"
+  },
+  "homepage": "https://your-domain.com",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "@vercel/node": "^2.0.0"
+  }
+}
